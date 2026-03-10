@@ -1,0 +1,45 @@
+/* Box Heaven - App Styles */
+
+/* Smooth transitions for all interactive elements */
+button, a, input, textarea {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Custom focus styles */
+input:focus, textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(15, 36, 51, 0.1);
+}
+
+/* Image hover effects */
+img {
+  transition: transform 0.3s ease;
+}
+
+/* Button press effect */
+button:active {
+  transform: scale(0.98);
+}
+
+/* Custom selection color */
+::selection {
+  background-color: rgba(15, 36, 51, 0.2);
+  color: #0f2433;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .fade-in {
+    animation-duration: 0.3s;
+  }
+}
+
+/* Prevent horizontal scroll */
+body {
+  overflow-x: hidden;
+}
+
+/* Loading state for images */
+img {
+  background-color: #f3f4f6;
+}
